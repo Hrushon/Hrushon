@@ -29,8 +29,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Кнопочный телефон, Raspberry Pi и Николай, или Как я автоматизировал нежелание брать трубку</div>
-                                <div class="date">20 Dec 2026</div>
+                                <div class="title">[Перевод] Что такое слово? Считаем величину внимания на слово в 50 языках</div>
+                                <div class="date">25 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -47,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">DAVM: разворачиваем готовую среду для аналитики данных и собираем первый дашборд</div>
-                                <div class="date">19 Dec 2026</div>
+                                <div class="title">Ставки сделаны. Как мы тестируем рекламные алгоритмы вместе с AI</div>
+                                <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
                     </section>
